@@ -1,0 +1,6 @@
+{
+  "name": "Ahmed Ben Chawki",
+  "description": "A powerful e-commerce dashboard and order management platform in Tunisian Dinars (TND) featuring order reception widgets, metrics graphs, cost calculations, budgeting tools, and an interactive customer ordering form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
